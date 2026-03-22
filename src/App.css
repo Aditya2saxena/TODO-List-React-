@@ -1,0 +1,120 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+  background-color:whitesmoke;
+  color: #c9d1d9;
+}
+
+/* CONTAINER */
+.container {
+  width: 60%;
+  margin: 50px auto;
+  text-align: center;
+}
+
+/* INPUT SECTION */
+.input-section {
+  margin-bottom: 30px;
+}
+
+.input-section input {
+  padding: 10px;
+  width: 60%;
+  border: none;
+  outline: none;
+  border-radius: 4px;
+  background-color: #161b22;
+  color: #fff;
+}
+
+.input-section button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  border: none;
+  background-color: #30363d;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.input-section button:hover {
+  background-color: #484f58;
+}
+
+/* HEADING */
+h2 {
+  margin: 20px 0;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* TASK LIST */
+ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+li {
+  background-color: #161b22;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* DONE TASK */
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 5px 10px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: #da3633;
+  color: white;
+}
+
+.done-btn {
+  background-color: #238636;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #f85149;
+}
+
+.done-btn:hover {
+  background-color: #2ea043;
+}
+
+/* MARK ALL BUTTON */
+.mark-all {
+  margin-top: 20px;
+  padding: 10px 15px;
+  background-color: #30363d;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+.mark-all:hover {
+  background-color: #484f58;
+}
